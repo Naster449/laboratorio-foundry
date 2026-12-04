@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente Empresarial</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="chat">
+    <h2>Asistente Empresarial</h2>
+    <label for="agent">Seleccionar agente</label>
+    <select id="agent">
+      <option value="agente1">Recursos Humanos</option>
+      <option value="agente2">Soporte Técnico</option>
+    </select>
+    <div id="messages" aria-live="polite"></div>
+    <form id="chatForm">
+      <input id="message" placeholder="Escribe tu consulta" required autocomplete="off">
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
