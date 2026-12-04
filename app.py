@@ -37,7 +37,12 @@ def chat():
         client = project.get_openai_client()
         response = client.responses.create(
             input=message.strip(),
-            extra_body={"agent": {"name": AGENTS[agent_key], "type": "agent_reference"}}
+            extra_body={
+                "agent_reference": {
+                    "name": AGENTS[agent_key],
+                    "type": "agent_reference"
+                }
+            }
         )
         return jsonify({
             "reply": response.output_text or "Sin respuesta"
